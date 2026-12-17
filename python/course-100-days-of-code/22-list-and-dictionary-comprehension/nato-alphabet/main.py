@@ -8,10 +8,18 @@ df_raw = pd.read_csv(
 )
 
 nato = {}
-for (key, value) in df_raw:
-    nato.append(key, value)
+for (index, row) in df_raw.iterrows():
+    nato[row.letter] = row.code
 
-print(nato)
+
 
 #TODO 2. Create a list of the phonetic code words from a word that the user inputs.
+user_input = input('Type in any word to transform it to the phonetic code words: ')
+
+word = []
+for letter in user_input:
+    if letter in nato.keys():
+        nato.key.append(word)
+        nato.value.append(word)
+print(word)
 
