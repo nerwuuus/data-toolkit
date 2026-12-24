@@ -7,7 +7,6 @@ def add(*args):
 add(1, 2, 3, 4)
 
 
-
 def calculate(n, **kwargs):
     n += kwargs['add']
     n *= kwargs['multiply']
