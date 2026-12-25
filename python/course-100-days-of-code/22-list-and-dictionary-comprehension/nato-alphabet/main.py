@@ -16,9 +16,21 @@ for (index, row) in df_raw.iterrows():
 #TODO 2. Create a list of the phonetic code words from a word that the user inputs.
 user_input = input('Type in any word to transform it to the phonetic code words: ').upper()
 
-word = []
-for letter in user_input:
-    if letter in nato.keys():
+def match_letter():
+    word = []
+
+    for letter in user_input:
         alphabet = nato[letter]
         word.append(alphabet)
+
+    return word
+
+keep_asking = True
+while keep_asking:
+    try:
+        word = match_letter()
+        keep_asking = False
+    except KeyError:
+        user_input = input('Sorry. Only letters or alphabet please. \n' \
+        'Enter a word: ').upper()
 print(word)
