@@ -1,7 +1,3 @@
-Dear [NAME],
-
-It's your birthday! Have a great day!
-
-All my love,
-
-Angela
+name,email,year,month,day
+Mum,placeholder@email.com,1966,11,16
+Dad,placeholder2@email.com,1967,06,17
